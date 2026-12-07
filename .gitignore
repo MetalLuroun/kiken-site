@@ -1,0 +1,14 @@
+.idea/
+.vscode/
+.DS_Store
+
+# 商业字体与大体积/个人素材不入库，见 README
+font/*
+!font/README.md
+images/bg.mp4
+images/QR.jpg
+
+# 后端运行数据（数据库与上传的图片）
+server/data/
+__pycache__/
+.pytest_cache/
